@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.messageCont{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+.message{
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 60px;
+    border-radius: 4px;
+    background-color: white;
+}
